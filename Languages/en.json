@@ -636,5 +636,8 @@
   "Show when Idle": "Show when Idle",
   "Show Lyrics": "Show Lyrics",
   "Top offset": "Top offset",
-  "Dock Delay": "Dock Delay"
+  "Dock Delay": "Dock Delay",
+  "Enable Sprinting": "Enable Sprinting",
+  "Show my presence on Discord": "Show my presence on Discord",
+  "Status: connect with Discord first": "Status: connect with Discord first"
 }
