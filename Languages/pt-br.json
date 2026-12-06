@@ -637,5 +637,8 @@
   "Show when Idle": "Mostrar quando ocioso",
   "Show Lyrics": "Mostrar letras",
   "Top offset": "Distância do topo",
-  "Dock Delay": "Atraso do dock"
+  "Dock Delay": "Atraso do dock",
+  "Enable Sprinting": "Habilitar Sprint",
+  "Show my presence on Discord": "Mostrar minha presença no Discord",
+  "Status: connect with Discord first": "Status: conecte com o Discord primeiro"
 }
